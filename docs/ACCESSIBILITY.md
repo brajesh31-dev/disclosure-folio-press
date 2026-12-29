@@ -1,0 +1,3 @@
+# Accessibility
+
+Use native details and summary, not a role substitution or click interception. Browser Space and Enter activate the summary. The category is shown in summary text; the native marker and revealed body expose open state. Independently labelled mode and filter selects preserve normal keyboard behavior. Global/visible/hidden receipts and open order provide textual evidence alongside the SVG. Focus indicators and status messages support reversible transactions. Filters hide entire sections without mutating open state. Hosted browser checks keyboard, touch and responsive width, not all assistive technologies.
