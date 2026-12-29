@@ -1,0 +1,3 @@
+# Verification
+
+Node fixture enumerates all1,957 ordered open subsets, independent/exclusive valid states, 125,297 legal native observations, both mode transitions and all scope operations, with a separate list-based oracle and malformed-state checks. Browser fixture enters real bench from home for four widths×two motion settings and asserts native Space/Enter/touch, open flags, body visibility, shared name exclusivity, exact SVG points/fill, filter-hidden openings, mode retention, no-op history, Undo/Reset, all routes and custom404, viewport overflow and request locality. Pages deployment follows successful verification. CodeQL full JS extraction and Actions checks are separate; actual results pending hosting.
