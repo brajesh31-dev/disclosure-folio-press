@@ -1,0 +1,17 @@
+name: Disclosure behavior issue
+description: Report reproducible fictional opening state
+title: "[Folio] "
+body:
+  - type: textarea
+    id: state
+    attributes:
+      label: Mode, filter, leaf actions and viewport
+      description: No personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual native open state
+    validations:
+      required: true
