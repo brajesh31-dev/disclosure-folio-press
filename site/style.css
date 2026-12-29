@@ -1,0 +1,41 @@
+:root{--paper:#272231;--ink:#f3e7d1;--line:#71617e;--violet:#ad9ac3;--gold:#d6a24c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--gold)}img{display:block;width:100%;height:auto}
+header,footer{max-width:1320px;margin:auto;padding:1.2rem 2.4rem;border-bottom:1px solid var(--line);
+ display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brand{font:900 1.3rem/.9 system-ui;letter-spacing:-.055em;text-decoration:none}.brand small{font:700 .6rem monospace;letter-spacing:.14em}
+nav{display:flex;gap:1rem;flex-wrap:wrap}.small,footer span{font:700 .7rem/1.4 monospace;letter-spacing:.12em}
+main{max-width:1320px;margin:auto;padding:2.3rem}h1,h2{font:normal 3rem/.95 Georgia,serif;letter-spacing:-.05em;overflow-wrap:anywhere}
+h1{font-size:clamp(3.2rem,8.6vw,8.5rem);margin:.4rem 0 1.1rem}h1 em{color:var(--gold);font-weight:normal}
+h2{font-size:clamp(2rem,4.6vw,4.8rem);margin:.4rem 0 1rem}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1.6rem;align-items:center}
+.hero p,.intro p,.case p,.notes p{max-width:60ch}.hero img,.specimens img,.case img{border:1px solid var(--line)}
+.button{display:inline-block;padding:.85rem 1.1rem;background:var(--gold);color:#272231;font-weight:bold;text-decoration:none}
+.button:hover{background:#efc879;color:#272231}.feature{padding:3rem 0;border-top:1px solid var(--line);margin-top:2rem}
+.specimens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.specimens a{text-decoration:none}
+.specimens span{display:block;font-weight:bold;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.closing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;background:#504066;padding:2rem}
+.intro{border-bottom:1px solid var(--line);padding-bottom:1rem;margin-bottom:1.3rem}.case{display:grid;
+ grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2rem;align-items:center;padding:2rem 0;border-bottom:1px solid var(--line)}
+.notes{max-width:75ch}.notes h2{font-size:2rem;margin-top:2rem}.bench{display:grid;align-items:start;
+ grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1.2rem}
+.plate,aside{min-width:0;border:1px solid var(--line);background:#352d40;padding:1.1rem}
+.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.filters label{font-weight:bold;font-size:.85rem}
+select,button{font:inherit;padding:.62rem;background:#504066;color:var(--ink);border:1px solid var(--violet);
+ max-width:100%;min-width:0}select{width:100%;display:block;margin-top:.4rem}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+#open-visible{background:var(--gold);color:#272231}
+details{border-top:1px solid var(--line);margin:0}details:last-child{border-bottom:1px solid var(--line)}
+details[hidden]{display:none}summary{font-weight:600;cursor:pointer;padding:1rem .2rem;overflow-wrap:anywhere}
+summary::marker{color:var(--gold)}summary .number{font:600 .8rem monospace;color:var(--gold);margin:0 .5rem}
+summary .tag{font-size:.75rem;margin-left:.6rem;color:var(--violet)}
+details[open] summary{background:#42354f}.leaf-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1rem;
+ padding:1rem .6rem}.leaf-body img{border:1px solid var(--line)}
+.leaf-body p{margin:0}aside svg{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.receipt{border-top:2px solid var(--line);padding:.7rem 0;font-weight:bold}#order-receipt{overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.skip{position:absolute;left:1rem;top:-6rem}
+.skip:focus{top:1rem;background:#504066;padding:.5rem;z-index:3}footer{border-top:1px solid var(--line);border-bottom:0;margin-top:2rem}
+@media(max-width:800px){main{padding:1.2rem}header,footer{padding:1rem}.bench,.hero,.case{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){main{padding:.75rem}.specimens,.closing,.leaf-body,.filters{grid-template-columns:minmax(0,1fr)}
+ .closing,.plate,aside{padding:.75rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
