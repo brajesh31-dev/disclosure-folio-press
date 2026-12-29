@@ -1,0 +1,3 @@
+# Folio design
+
+A charcoal-violet background and saffron print accents frame an original staggered leaf cover. Three original visual specimens illustrate symbolic material, layout and register concepts. The interactive bench retains native details with summary marker, a category tag, an actual revealed body, and separate global register. The visual SVG open polygon tilts relative to the closed rectangle, reflecting actual native state. At small widths grid sections and leaf bodies stack; native controls and summary text remain inside tracks. No actual printer or material instructions, no copied template artwork.
